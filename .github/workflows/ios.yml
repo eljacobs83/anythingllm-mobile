@@ -63,8 +63,6 @@ jobs:
           pid=$(xcrun simctl launch "$device" ai.AnythingLLM | awk '{print $2}')
           sleep 30
           xcrun simctl io "$device" screenshot launch.png
-          sips -Z 700 -s format jpeg -s formatOptions 45 launch.png --out launch.jpg > /dev/null
-          echo "SHOT:$(base64 -i launch.jpg | tr -d '\n')"
           xcrun simctl spawn "$device" log show --last 2m --style compact --predicate 'process == "AnythingLLM"' | grep -iE "javascript|react|fatal|exception|error|siri" | cut -c1-300 | head -60 || true
           if ! kill -0 "$pid"; then
             echo "error: the app is no longer running"
@@ -84,4 +82,6 @@ jobs:
         if: always()
         with:
           name: logs
-          path: ios/*.log
+          path: |
+            ios/*.log
+            ios/launch.png
