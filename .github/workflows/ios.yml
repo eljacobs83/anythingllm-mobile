@@ -39,7 +39,6 @@ jobs:
       - run: gem install cocoapods -v 1.16.2 --no-document
       - run: pod install --repo-update
         working-directory: ios
-      - run: cat ios/Podfile.lock
       - uses: actions/upload-artifact@v4
         with:
           name: Podfile.lock
@@ -52,6 +51,38 @@ jobs:
             -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -derivedDataPath build \
             ARCHS=arm64 CODE_SIGNING_ALLOWED=NO build | tee xcodebuild.log | grep -E "error:|warning: .*AnythingLLM/|\*\* " || {
               grep -nE "error:|fatal error|^Undefined symbols|duplicate symbol" -A8 xcodebuild.log | tail -200; exit 1; }
+      - name: Debug App Intents
+        if: always()
+        working-directory: ios
+        run: |
+          xcodebuild -version
+          grep -n -B14 -A6 "RCTDeprecation' in AST file" xcodebuild.log | cut -c1-1200 | head -80 || true
+          echo =====; grep -n -B12 -m1 "Unable to parse extract.actionsdata" xcodebuild.log | cut -c1-1800 || true
+          echo =====; grep -n "appintentsmetadataprocessor" -A3 xcodebuild.log | grep -v "Pods.build" | cut -c1-500 | tail -30 || true
+          APP=build/Build/Products/Release-iphonesimulator/AnythingLLM.app
+          ls -R $APP/Metadata.appintents || true
+          python3 -m json.tool $APP/Metadata.appintents/extract.actionsdata | head -400 || true
+      - run: ./check-siri-metadata.sh build/Build/Products/Release-iphonesimulator/AnythingLLM.app
+        if: always()
+        working-directory: ios
+      - name: Launch in the simulator
+        if: always()
+        working-directory: ios
+        run: |
+          device=$(xcrun simctl list devices available | grep -E "iPhone" | head -1 | grep -oE "[0-9A-F-]{36}")
+          xcrun simctl boot "$device"; xcrun simctl bootstatus "$device" -b > /dev/null
+          xcrun simctl install "$device" build/Build/Products/Release-iphonesimulator/AnythingLLM.app
+          pid=$(xcrun simctl launch "$device" ai.AnythingLLM | awk '{print $2}')
+          sleep 30
+          xcrun simctl io "$device" screenshot launch.png
+          sips -Z 700 -s format jpeg -s formatOptions 45 launch.png --out launch.jpg > /dev/null
+          echo "SHOT:$(base64 -i launch.jpg | tr -d '\n')"
+          xcrun simctl spawn "$device" log show --last 2m --style compact --predicate 'process == "AnythingLLM"' | grep -iE "javascript|react|fatal|exception|error|siri" | cut -c1-300 | head -60 || true
+          if ! kill -0 "$pid"; then
+            echo "error: the app is no longer running"
+            head -c 6000 ~/Library/Logs/DiagnosticReports/AnythingLLM*.ips || true
+            exit 1
+          fi
       - uses: actions/upload-artifact@v4
         if: always()
         with:
