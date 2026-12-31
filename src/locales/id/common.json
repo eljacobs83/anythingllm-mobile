@@ -111,7 +111,9 @@
       "android_only": "Hanya Android",
       "description_available": "Menambahkan \"Tanya dengan AnythingLLM\" ke menu yang muncul saat Anda memilih teks di aplikasi apa pun. Gunakan untuk menyempurnakan, memendekkan, atau memperbaiki apa yang Anda tulis, atau untuk merangkum, menjelaskan, dan meneliti apa yang Anda baca - dengan model apa pun yang Anda pilih di sini.",
       "description_unavailable": "Di Android, AnythingLLM dapat muncul di menu yang ditampilkan saat Anda memilih teks di aplikasi apa pun, untuk mengedit atau merangkumnya dengan model pilihan Anda. iOS tidak menawarkan aplikasi hook ini.",
-      "assistant": "Bantuan Perangkat"
+      "assistant": "Bantuan Perangkat",
+      "siri": "Siri dan Pintasan",
+      "siri_description": "Ucapkan \"{{ask}}\", lalu Siri akan menanyakan pertanyaan Anda dan membacakan jawabannya. Ucapkan \"{{talk}}\" untuk membuka chat baru yang langsung mendengarkan. Model di perangkat harus membuka aplikasi untuk menjawab. Keduanya juga tersedia sebagai tindakan di aplikasi Pintasan. Frasanya dalam bahasa Inggris."
     },
     "assistant": {
       "page_title": "Bantuan Perangkat",
@@ -1537,5 +1539,8 @@
     "connect_message": null,
     "connect_confirm": null,
     "connect_invalid": null
+  },
+  "siri": {
+    "answer_in_app": "Jawabannya ada di AnythingLLM."
   }
 }

@@ -111,7 +111,9 @@
       "android_only": "Solo Android",
       "description_available": "Aggiunge \"Chiedi con AnythingLLM\" al menu che appare quando selezioni il testo in qualsiasi app. Usalo per perfezionare, accorciare o correggere ciò che stai scrivendo, oppure per riassumere, spiegare e ricercare ciò che stai leggendo - con il modello che hai scelto qui.",
       "description_unavailable": "Su Android, AnythingLLM può apparire nel menu che si mostra quando selezioni il testo in qualsiasi app, per modificarlo o riassumerlo con il tuo modello scelto. iOS non offre alle app questo gancio.",
-      "assistant": "Assistente dispositivo"
+      "assistant": "Assistente dispositivo",
+      "siri": "Siri e Comandi Rapidi",
+      "siri_description": "Di' \"{{ask}}\": Siri ti chiede la domanda e poi legge la risposta. Di' \"{{talk}}\" per aprire una nuova chat già in ascolto. I modelli sul dispositivo devono aprire l'app per rispondere. Entrambe sono anche azioni nell'app Comandi Rapidi. Le frasi sono in inglese."
     },
     "assistant": {
       "page_title": "Assistente dispositivo",
@@ -1631,5 +1633,8 @@
     "connect_message": null,
     "connect_confirm": null,
     "connect_invalid": null
+  },
+  "siri": {
+    "answer_in_app": "La risposta è in AnythingLLM."
   }
 }

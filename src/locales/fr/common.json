@@ -111,7 +111,9 @@
       "android_only": "Android uniquement",
       "description_available": "Ajoute \"Demander à AnythingLLM\" au menu qui s'affiche lorsque vous sélectionnez du texte dans une application. Utilisez-le pour affiner, raccourcir ou corriger ce que vous écrivez, ou pour résumer, expliquer et rechercher ce que vous lisez - avec le modèle que vous avez sélectionné ici.",
       "description_unavailable": "Sur Android, AnythingLLM peut apparaître dans le menu qui s'affiche lorsque vous sélectionnez du texte dans une application, pour l'éditer ou le résumer avec votre modèle choisi. iOS n'offre pas aux applications ce hook.",
-      "assistant": "Assistant appareil"
+      "assistant": "Assistant appareil",
+      "siri": "Siri et Raccourcis",
+      "siri_description": "Dites \"{{ask}}\" : Siri vous demande votre question, puis lit la réponse. Dites \"{{talk}}\" pour ouvrir une nouvelle discussion déjà à l'écoute. Les modèles sur l'appareil doivent ouvrir l'app pour répondre. Les deux sont aussi des actions de l'app Raccourcis. Les phrases sont en anglais."
     },
     "assistant": {
       "page_title": "Assistant appareil",
@@ -1631,5 +1633,8 @@
     "connect_message": null,
     "connect_confirm": null,
     "connect_invalid": null
+  },
+  "siri": {
+    "answer_in_app": "La réponse se trouve dans AnythingLLM."
   }
 }

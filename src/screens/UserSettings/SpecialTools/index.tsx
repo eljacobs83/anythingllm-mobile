@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { ScrollView, Text, TouchableOpacity, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
-import { ArrowLeft, TextAa } from 'phosphor-react-native';
+import { ArrowLeft, Microphone, TextAa } from 'phosphor-react-native';
 import SafeView, { usePageColumn } from '@/components/SafeView';
 import ToggleSwitch from '@/components/ToggleSwitch';
 import useHighjackBackButtonPress from '@/hooks/useHighjackBackButtonPress';
@@ -9,6 +9,7 @@ import usePalette from '@/hooks/usePalette';
 import { showToast } from '@/utils/Notification';
 import Telemetry from '@/utils/Telemetry';
 import { isQuickContextAvailable, isQuickContextEnabled, setQuickContextEnabled } from '@/quickContext';
+import { isSiriAvailable } from '@/siri';
 import { IWorkspacePageKey } from '../index';
 import { useTranslation } from 'react-i18next';
 
@@ -18,8 +19,9 @@ interface SpecialToolsProps {
 
 /**
  * Settings > Special tools: the system-level integrations that live outside the app's own screens.
- * Each one can be switched off here so it stops appearing in the OS. Today that is Context awareness,
- * the "Ask with AnythingLLM" entry in other apps' text-selection toolbars (Android).
+ *  - Context awareness, the "Ask with AnythingLLM" entry in other apps' text-selection toolbars (Android). It can
+ *    be switched off here so it stops appearing in the OS.
+ *  - Siri and Shortcuts (iOS). iOS has its own switch for these, so this only explains what to say.
  */
 export default function SpecialTools({ goToPage }: SpecialToolsProps) {
   const { t } = useTranslation();
@@ -51,9 +53,34 @@ export default function SpecialTools({ goToPage }: SpecialToolsProps) {
       <ScrollView
         showsVerticalScrollIndicator={false}
         contentContainerStyle={[{ paddingHorizontal: 8, paddingBottom: insets.bottom + 20, gap: 24 }, column]}>
+        {isSiriAvailable() && <SiriInfo />}
         <ContextAwarenessSetting />
       </ScrollView>
     </SafeView>
+  );
+}
+
+/** Phrases registered in ios/AnythingLLM/Siri/AnythingLLMIntents.swift. They are English in every language. */
+const SIRI_PHRASES = { ask: 'Hey Siri, ask AnythingLLM', talk: 'Hey Siri, talk to AnythingLLM' };
+
+function SiriInfo() {
+  const { t } = useTranslation();
+  const palette = usePalette();
+  return (
+    <View className="w-full flex flex-col" style={{ gap: 12 }}>
+      <Text style={{ color: palette.textSecondary }} className="text-sm uppercase">{t('settings.special_tools.siri')}</Text>
+      <View className="flex flex-col rounded-lg" style={{ backgroundColor: palette.surface, padding: 14, gap: 12 }}>
+        {Object.values(SIRI_PHRASES).map((phrase) => (
+          <View key={phrase} className="flex flex-row items-center" style={{ gap: 10 }}>
+            <Microphone size={20} color={palette.icon} />
+            <Text className="text-white light:text-[#0E0F0F] text-lg flex-1">{phrase}</Text>
+          </View>
+        ))}
+      </View>
+      <Text style={{ color: palette.textSecondary }} className="text-sm">
+        {t('settings.special_tools.siri_description', SIRI_PHRASES)}
+      </Text>
+    </View>
   );
 }
 

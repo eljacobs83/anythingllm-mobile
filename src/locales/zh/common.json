@@ -111,7 +111,9 @@
       "android_only": "仅 Android",
       "description_available": "在任何应用程序中选择文本时，将\"使用 AnythingLLM 询问\"添加到显示的菜单中。使用它来完善、缩短或修复您正在写的内容，或者用您选择的模型来总结、解释和研究您正在读的内容。",
       "description_unavailable": "在 Android 上，当您在任何应用程序中选择文本时，AnythingLLM 可以出现在显示的菜单中，以使用您选择的模型编辑或总结它。iOS 不为应用程序提供此钩子。",
-      "assistant": "设备助手"
+      "assistant": "设备助手",
+      "siri": "Siri 与快捷指令",
+      "siri_description": "说“{{ask}}”，Siri 会询问您的问题，然后朗读回答。说“{{talk}}”可打开一个已在聆听的新对话。设备端模型需要打开应用才能回答。两者也可作为快捷指令应用中的操作使用。这些短语为英文。"
     },
     "assistant": {
       "page_title": "设备助手",
@@ -1537,5 +1539,8 @@
     "connect_message": null,
     "connect_confirm": null,
     "connect_invalid": null
+  },
+  "siri": {
+    "answer_in_app": "回答在 AnythingLLM 中。"
   }
 }

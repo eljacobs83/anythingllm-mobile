@@ -53,6 +53,8 @@ class Telemetry {
             QUICK_CONTEXT_TOGGLED: 'quick_context_toggled',
             /** "Set up" / "Change" in Settings > Device Assistant, which opens Android's assistant settings (payload: alreadyDefault) */
             ASSISTANT_SETUP_OPENED: 'assistant_setup_opened',
+            /** A question asked through Siri or Shortcuts ended (payload: status) */
+            SIRI_ASKED: 'siri_asked',
             /** The assist gesture opened the assistant overlay */
             ASSISTANT_INVOKED: 'assistant_invoked',
             /** A prompt was sent from the assistant overlay (payload: screenshot, voice, followUp) */
@@ -101,17 +103,25 @@ class Telemetry {
     constructor() {
         if (Telemetry.instance) return Telemetry.instance;
         Telemetry.instance = this;
-        this.analytics = getAnalytics(getApp());
-        // Creating the Crashlytics instance installs its global JS error handler, so fatal JS
-        // errors and native crashes are reported with their message and stack. Follows the same opt-out.
-        this.crashlytics = getCrashlytics();
+        try {
+            this.analytics = getAnalytics(getApp());
+            // Creating the Crashlytics instance installs its global JS error handler, so fatal JS
+            // errors and native crashes are reported with their message and stack. Follows the same opt-out.
+            this.crashlytics = getCrashlytics();
+        } catch (e) {
+            // No Firebase config in this build (an iOS build without GoogleService-Info.plist). This module loads
+            // before anything else, so throwing here would keep the app from starting.
+            this.analytics = null;
+            this.crashlytics = null;
+            console.warn('[Telemetry] Firebase is not configured - telemetry is off', e);
+        }
         this.ready = AsyncStorage.getItem(TELEMETRY_ENABLED_KEY)
             .then(async (value) => {
                 this.enabled = value !== 'false';
                 if (!this.enabled)
                     await Promise.all([
-                        setAnalyticsCollectionEnabled(this.analytics!, false),
-                        setCrashlyticsCollectionEnabled(this.crashlytics!, false),
+                        this.analytics && setAnalyticsCollectionEnabled(this.analytics, false),
+                        this.crashlytics && setCrashlyticsCollectionEnabled(this.crashlytics, false),
                     ]);
             })
             .catch((e) => console.error('[Telemetry] could not read opt-out setting', e));
@@ -126,9 +136,9 @@ class Telemetry {
      * https://rnfirebase.io/analytics/usage#custom-events
      */
     logEvent(name: string, params: Record<string, any> = {}) {
-        if (!this.enabled) return;
+        if (!this.enabled || !this.analytics) return;
         if (isDebugMode) this.log(`Tracking event: ${name}`, params);
-        logEvent(this.analytics!, name, params);
+        logEvent(this.analytics, name, params);
     }
 
     /**
@@ -206,9 +216,9 @@ class Telemetry {
         this.enabled = enabled;
         await Promise.all([
             AsyncStorage.setItem(TELEMETRY_ENABLED_KEY, String(enabled)),
-            setAnalyticsCollectionEnabled(this.analytics!, enabled),
+            this.analytics && setAnalyticsCollectionEnabled(this.analytics, enabled),
             // Crash reports stay off in dev builds (firebase.json crashlytics_debug_enabled)
-            setCrashlyticsCollectionEnabled(this.crashlytics!, enabled && !__DEV__),
+            this.crashlytics && setCrashlyticsCollectionEnabled(this.crashlytics, enabled && !__DEV__),
         ]);
         if (isDebugMode) this.log(`Anonymous telemetry ${enabled ? 'enabled' : 'disabled'}`);
     }

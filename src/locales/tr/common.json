@@ -111,7 +111,9 @@
       "android_only": "Yalnızca Android",
       "description_available": "Herhangi bir uygulamada metni seçtiğinizde görünen menüye \"AnythingLLM ile Sor\" öğesini ekler. Yazdığınız şeyi cilalayabilir, kısaltabilir veya düzeltebilir, ya da buraya seçtiğiniz modeldi kullanarak okuduğunuz şeyi özetleyebilir, açıklayabilir ve araştırabilirsiniz.",
       "description_unavailable": "Android'de AnythingLLM, herhangi bir uygulamada metin seçtiğinizde gösterilen menüde görünebilir ve seçtiğiniz modeldi onu düzenlemek veya özetlemek için kullanabilirsiniz. iOS uygulamalar için bu hook sunmuyor.",
-      "assistant": "Cihaz Yardımcı"
+      "assistant": "Cihaz Yardımcı",
+      "siri": "Siri ve Kestirmeler",
+      "siri_description": "\"{{ask}}\" deyin; Siri sorunuzu sorar ve yanıtı sesli okur. \"{{talk}}\" diyerek dinlemeye hazır yeni bir sohbet açın. Cihazdaki modellerin yanıt vermek için uygulamayı açması gerekir. İkisi de Kestirmeler uygulamasında eylem olarak bulunur. İfadeler İngilizcedir."
     },
     "assistant": {
       "page_title": "Cihaz Yardımcı",
@@ -1584,5 +1586,8 @@
     "connect_message": null,
     "connect_confirm": null,
     "connect_invalid": null
+  },
+  "siri": {
+    "answer_in_app": "Yanıt AnythingLLM içinde."
   }
 }

@@ -111,7 +111,9 @@
       "android_only": "Chỉ Android",
       "description_available": "Thêm \"Hỏi với AnythingLLM\" vào menu xuất hiện khi bạn chọn văn bản trong bất kỳ ứng dụng nào. Sử dụng nó để hoàn thiện, rút ngắn hoặc sửa những gì bạn đang viết, hoặc để tóm tắt, giải thích và nghiên cứu những gì bạn đang đọc - với bất kỳ mô hình nào bạn đã chọn ở đây.",
       "description_unavailable": "Trên Android, AnythingLLM có thể xuất hiện trong menu hiển thị khi bạn chọn văn bản trong bất kỳ ứng dụng nào, để chỉnh sửa hoặc tóm tắt nó bằng mô hình bạn chọn. iOS không cung cấp hook này cho các ứng dụng.",
-      "assistant": "Trợ lý thiết bị"
+      "assistant": "Trợ lý thiết bị",
+      "siri": "Siri và Phím tắt",
+      "siri_description": "Nói \"{{ask}}\", Siri sẽ hỏi câu hỏi của bạn rồi đọc câu trả lời. Nói \"{{talk}}\" để mở cuộc trò chuyện mới đang lắng nghe sẵn. Mô hình trên thiết bị phải mở ứng dụng để trả lời. Cả hai cũng là tác vụ trong ứng dụng Phím tắt. Các câu lệnh bằng tiếng Anh."
     },
     "assistant": {
       "page_title": "Trợ lý thiết bị",
@@ -1537,5 +1539,8 @@
     "connect_message": null,
     "connect_confirm": null,
     "connect_invalid": null
+  },
+  "siri": {
+    "answer_in_app": "Câu trả lời có trong AnythingLLM."
   }
 }

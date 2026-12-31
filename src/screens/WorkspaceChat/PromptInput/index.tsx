@@ -33,6 +33,7 @@ import useRouteObserver from "@/hooks/useRouteObserver";
 import { useChatHandlerContext } from "@/hooks/useChatHandler/index";
 import useLlmPreference from "@/hooks/useLLMPreference";
 import useSpeechToText from "@/hooks/useSpeechToText";
+import useSiriHandoff from "@/siri/useSiriHandoff";
 import { useTranslation } from "react-i18next";
 import { useNavigation } from "@react-navigation/native";
 import { ATTENTION_YELLOW, CTA_BLUE } from "@/utils/theme";
@@ -47,9 +48,10 @@ export const snapPointsDefault = ["22%", "60%", "100%"];
 
 interface PromptInputProps {
   attachmentHandler: AttachmentInterface;
+  threadSlug: string | null;
 }
 
-export default function PromptInput({ attachmentHandler }: PromptInputProps) {
+export default function PromptInput({ attachmentHandler, threadSlug }: PromptInputProps) {
   const { t } = useTranslation();
   const chatHandler = useChatHandlerContext();
   const { llmPreferences } = useLlmPreference();
@@ -99,6 +101,7 @@ export default function PromptInput({ attachmentHandler }: PromptInputProps) {
   const speechToText = useSpeechToText(
     useCallback((text: string) => chatHandler.setPrompt(text), [chatHandler]),
   );
+  useSiriHandoff(threadSlug, chatHandler, speechToText.startListening);
 
   const hasModelSelected = useMemo(() => {
     return !!llmPreferences?.config?.model;

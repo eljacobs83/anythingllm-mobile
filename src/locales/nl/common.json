@@ -111,7 +111,9 @@
       "android_only": "Alleen Android",
       "description_available": "Voegt \"Vragen aan AnythingLLM\" toe aan het menu dat verschijnt wanneer je tekst selecteert in een app. Gebruik het om wat je schrijft op te polijsten, in te korten of te corrigeren, of om wat je leest samen te vatten, uit te leggen en te onderzoeken - met welk model je hier hebt geselecteerd.",
       "description_unavailable": "Op Android kan AnythingLLM verschijnen in het menu dat wordt weergegeven wanneer je tekst selecteert in een app, om het met je gekozen model te bewerken of samen te vatten. iOS biedt apps deze hook niet.",
-      "assistant": "Apparaatassistent"
+      "assistant": "Apparaatassistent",
+      "siri": "Siri en Opdrachten",
+      "siri_description": "Zeg \"{{ask}}\" en Siri vraagt naar je vraag en leest daarna het antwoord voor. Zeg \"{{talk}}\" om een nieuwe chat te openen die meteen luistert. Modellen op het apparaat moeten de app openen om te antwoorden. Beide zijn ook acties in de app Opdrachten. De zinnen zijn in het Engels."
     },
     "assistant": {
       "page_title": "Assistent",
@@ -1584,5 +1586,8 @@
     "connect_message": null,
     "connect_confirm": null,
     "connect_invalid": null
+  },
+  "siri": {
+    "answer_in_app": "Het antwoord staat in AnythingLLM."
   }
 }

@@ -31,8 +31,26 @@
 		<key>NSAllowsLocalNetworking</key>
 		<true/>
 	</dict>
-	<key>NSLocationWhenInUseUsageDescription</key>
-	<string/>
+	<key>NSCalendarsUsageDescription</key>
+	<string>AnythingLLM uses your calendar to answer questions about your schedule and to add events you ask for.</string>
+	<key>NSCalendarsFullAccessUsageDescription</key>
+	<string>AnythingLLM uses your calendar to answer questions about your schedule and to add events you ask for.</string>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>AnythingLLM connects to AnythingLLM, Ollama, LM Studio and other model servers on your network.</string>
+	<!-- Other names Siri accepts for the app: "AnythingLLM" is hard to recognize when spoken. -->
+	<key>INAlternativeAppNames</key>
+	<array>
+		<dict>
+			<key>INAlternativeAppName</key>
+			<string>Anything LLM</string>
+			<key>INAlternativeAppNamePronunciationHint</key>
+			<string>anything el el em</string>
+		</dict>
+		<dict>
+			<key>INAlternativeAppName</key>
+			<string>Anything</string>
+		</dict>
+	</array>
 	<key>NSCameraUsageDescription</key>
 	<string>AnythingLLM uses the camera to scan connection QR codes and to take photos to send to your model.</string>
 	<key>NSPhotoLibraryUsageDescription</key>

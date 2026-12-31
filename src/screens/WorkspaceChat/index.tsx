@@ -67,7 +67,7 @@ export default function WorkspaceChat() {
         {/* The empty-thread suggestions adapt to shared attachments, so the history needs to see them too */}
         <AttachmentsProvider value={attachmentHandler}>
           <ChatHistory />
-          <PromptInput attachmentHandler={attachmentHandler} />
+          <PromptInput attachmentHandler={attachmentHandler} threadSlug={threadSlug} />
         </AttachmentsProvider>
         {/* Long-press message actions - needs the chat handler context, so it lives inside the wrapper */}
         <MessageActionsSheet workspace={workspace} thread={thread} />

@@ -111,7 +111,9 @@
       "android_only": "Solo Android",
       "description_available": "Agrega \"Preguntar con AnythingLLM\" al menú que aparece cuando selecciona texto en cualquier aplicación. Úselo para pulir, acortar o corregir lo que está escribiendo, o para resumir, explicar e investigar lo que está leyendo, con el modelo que haya seleccionado aquí.",
       "description_unavailable": "En Android, AnythingLLM puede aparecer en el menú que se muestra cuando selecciona texto en cualquier aplicación, para editarlo o resumirlo con su modelo elegido. iOS no ofrece este gancho a las aplicaciones.",
-      "assistant": "Asistente del dispositivo"
+      "assistant": "Asistente del dispositivo",
+      "siri": "Siri y Atajos",
+      "siri_description": "Di \"{{ask}}\" y Siri te pedirá la pregunta y leerá la respuesta. Di \"{{talk}}\" para abrir un chat nuevo que ya está escuchando. Los modelos en el dispositivo tienen que abrir la app para responder. Ambas son también acciones de la app Atajos. Las frases están en inglés."
     },
     "assistant": {
       "page_title": "Asistente del dispositivo",
@@ -1631,5 +1633,8 @@
     "connect_message": null,
     "connect_confirm": null,
     "connect_invalid": null
+  },
+  "siri": {
+    "answer_in_app": "La respuesta está en AnythingLLM."
   }
 }

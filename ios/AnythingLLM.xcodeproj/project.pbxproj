@@ -11,22 +11,27 @@
 		13B07FBC1A68108700A75B9A /* AppDelegate.mm in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB01A68108700A75B9A /* AppDelegate.mm */; };
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
 		13B07FC11A68108700A75B9A /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB71A68108700A75B9A /* main.m */; };
+		1AFFFF98FCE013243632AC81 /* SiriModule.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD05C5316F98BFE29EAE65B1 /* SiriModule.swift */; };
 		1C5077855E738169D7580281 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 56D1BD968C32BD43D7C02874 /* PrivacyInfo.xcprivacy */; };
-		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
-		A85081982D6255F000BDE4BC /* KeepAwakeModule.h in Sources */ = {isa = PBXBuildFile; fileRef = A85081962D6255F000BDE4BC /* KeepAwakeModule.h */; };
-		A85081992D6255F000BDE4BC /* KeepAwakeModule.m in Sources */ = {isa = PBXBuildFile; fileRef = A85081972D6255F000BDE4BC /* KeepAwakeModule.m */; };
-		C4A1D0032E9B000100A1B2C3 /* LoopbackAuthModule.h in Sources */ = {isa = PBXBuildFile; fileRef = C4A1D0012E9B000100A1B2C3 /* LoopbackAuthModule.h */; };
-		C4A1D0042E9B000100A1B2C3 /* LoopbackAuthModule.m in Sources */ = {isa = PBXBuildFile; fileRef = C4A1D0022E9B000100A1B2C3 /* LoopbackAuthModule.m */; };
+		24C4EB649E46F68A6FB1B786 /* AnythingLLMIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 901EC397F4F1269FEF09F577 /* AnythingLLMIntents.swift */; };
 		5C10CA112EF3A00100AB12C3 /* ScreenLockModule.h in Sources */ = {isa = PBXBuildFile; fileRef = 5C10CA0F2EF3A00100AB12C1 /* ScreenLockModule.h */; };
 		5C10CA122EF3A00100AB12C4 /* ScreenLockModule.m in Sources */ = {isa = PBXBuildFile; fileRef = 5C10CA102EF3A00100AB12C2 /* ScreenLockModule.m */; };
 		7A5C0DE12F1B400100AB12D3 /* SharedContentModule.h in Sources */ = {isa = PBXBuildFile; fileRef = 7A5C0DE02F1B400100AB12D1 /* SharedContentModule.h */; };
 		7A5C0DE22F1B400100AB12D4 /* SharedContentModule.m in Sources */ = {isa = PBXBuildFile; fileRef = 7A5C0DE32F1B400100AB12D2 /* SharedContentModule.m */; };
-		C1A5D15A2F90000100C1A5D1 /* ClashDisplay-Medium.ttf in Resources */ = {isa = PBXBuildFile; fileRef = C1A5D1592F90000100C1A5D1 /* ClashDisplay-Medium.ttf */; };
-		A8894CE22D0E02AF00FA6CAC /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = A8894CE12D0E02AF00FA6CAC /* GoogleService-Info.plist */; };
+		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		A85081982D6255F000BDE4BC /* KeepAwakeModule.h in Sources */ = {isa = PBXBuildFile; fileRef = A85081962D6255F000BDE4BC /* KeepAwakeModule.h */; };
+		A85081992D6255F000BDE4BC /* KeepAwakeModule.m in Sources */ = {isa = PBXBuildFile; fileRef = A85081972D6255F000BDE4BC /* KeepAwakeModule.m */; };
 		A88DF87F2D0B6F7400239E77 /* DeviceInfoModule.h in Sources */ = {isa = PBXBuildFile; fileRef = A88DF87D2D0B6F7400239E77 /* DeviceInfoModule.h */; };
 		A88DF8802D0B6F7400239E77 /* DeviceInfoModule.m in Sources */ = {isa = PBXBuildFile; fileRef = A88DF87E2D0B6F7400239E77 /* DeviceInfoModule.m */; };
 		ACB048A1D4B12175111FED89 /* libPods-AnythingLLM-AnythingLLMTests.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 79A3B9EA89EFE88FA274FD1C /* libPods-AnythingLLM-AnythingLLMTests.a */; };
+		B6D8786E187FEC593C6FA754 /* VectorBox.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9AFDBE64E7DA788126C3BD40 /* VectorBox.swift */; };
 		C3B4E5DF753F2A61870BEB67 /* libPods-AnythingLLM.a in Frameworks */ = {isa = PBXBuildFile; fileRef = B2B1B50A483B5EBA13F9E622 /* libPods-AnythingLLM.a */; };
+		C44F06D98154584BF986968E /* SwiftModules.m in Sources */ = {isa = PBXBuildFile; fileRef = B06A8A30D84B92228179CAA4 /* SwiftModules.m */; };
+		C4A1D0032E9B000100A1B2C3 /* LoopbackAuthModule.h in Sources */ = {isa = PBXBuildFile; fileRef = C4A1D0012E9B000100A1B2C3 /* LoopbackAuthModule.h */; };
+		C4A1D0042E9B000100A1B2C3 /* LoopbackAuthModule.m in Sources */ = {isa = PBXBuildFile; fileRef = C4A1D0022E9B000100A1B2C3 /* LoopbackAuthModule.m */; };
+		CBB5A1BD56CEE5E733089879 /* WebScraperModule.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41F3927C20E560EA96CD688F /* WebScraperModule.swift */; };
+		F1A02A6CCA43E4B7BE2315FB /* SiriRequestBroker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 38809951A0EE16F87C82EE6A /* SiriRequestBroker.swift */; };
+		FB5CBE0FB29211DF723287C9 /* PdfParserModule.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E7A1A55B1F8DD9C3EB80585 /* PdfParserModule.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -43,6 +48,7 @@
 		00E356EE1AD99517003FC87E /* AnythingLLMTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AnythingLLMTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		00E356F11AD99517003FC87E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		00E356F21AD99517003FC87E /* AnythingLLMTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AnythingLLMTests.m; sourceTree = "<group>"; };
+		0E7A1A55B1F8DD9C3EB80585 /* PdfParserModule.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PdfParserModule.swift; path = AnythingLLM/PdfParserModule.swift; sourceTree = "<group>"; };
 		13B07F961A680F5B00A75B9A /* AnythingLLM.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AnythingLLM.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		13B07FAF1A68108700A75B9A /* AppDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = AppDelegate.h; path = AnythingLLM/AppDelegate.h; sourceTree = "<group>"; };
 		13B07FB01A68108700A75B9A /* AppDelegate.mm */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.cpp.objcpp; name = AppDelegate.mm; path = AnythingLLM/AppDelegate.mm; sourceTree = "<group>"; };
@@ -51,25 +57,32 @@
 		13B07FB71A68108700A75B9A /* main.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = main.m; path = AnythingLLM/main.m; sourceTree = "<group>"; };
 		2502009346FB84D4290094D7 /* Pods-AnythingLLM.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AnythingLLM.release.xcconfig"; path = "Target Support Files/Pods-AnythingLLM/Pods-AnythingLLM.release.xcconfig"; sourceTree = "<group>"; };
 		340A2151750B488EE0567E04 /* Pods-AnythingLLM.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AnythingLLM.debug.xcconfig"; path = "Target Support Files/Pods-AnythingLLM/Pods-AnythingLLM.debug.xcconfig"; sourceTree = "<group>"; };
+		38809951A0EE16F87C82EE6A /* SiriRequestBroker.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SiriRequestBroker.swift; path = AnythingLLM/Siri/SiriRequestBroker.swift; sourceTree = "<group>"; };
+		41F3927C20E560EA96CD688F /* WebScraperModule.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = WebScraperModule.swift; path = AnythingLLM/WebScraperModule.swift; sourceTree = "<group>"; };
 		56D1BD968C32BD43D7C02874 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xml; name = PrivacyInfo.xcprivacy; path = AnythingLLM/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
-		5E01428B4E51E39CBC5D2180 /* Pods-AnythingLLM-AnythingLLMTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AnythingLLM-AnythingLLMTests.debug.xcconfig"; path = "Target Support Files/Pods-AnythingLLM-AnythingLLMTests/Pods-AnythingLLM-AnythingLLMTests.debug.xcconfig"; sourceTree = "<group>"; };
-		79A3B9EA89EFE88FA274FD1C /* libPods-AnythingLLM-AnythingLLMTests.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-AnythingLLM-AnythingLLMTests.a"; sourceTree = BUILT_PRODUCTS_DIR; };
-		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = AnythingLLM/LaunchScreen.storyboard; sourceTree = "<group>"; };
-		A85081962D6255F000BDE4BC /* KeepAwakeModule.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = KeepAwakeModule.h; path = AnythingLLM/KeepAwakeModule.h; sourceTree = "<group>"; };
-		A85081972D6255F000BDE4BC /* KeepAwakeModule.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = KeepAwakeModule.m; path = AnythingLLM/KeepAwakeModule.m; sourceTree = "<group>"; };
-		C4A1D0012E9B000100A1B2C3 /* LoopbackAuthModule.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = LoopbackAuthModule.h; path = AnythingLLM/LoopbackAuthModule.h; sourceTree = "<group>"; };
-		C4A1D0022E9B000100A1B2C3 /* LoopbackAuthModule.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = LoopbackAuthModule.m; path = AnythingLLM/LoopbackAuthModule.m; sourceTree = "<group>"; };
 		5C10CA0F2EF3A00100AB12C1 /* ScreenLockModule.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = ScreenLockModule.h; path = AnythingLLM/ScreenLockModule.h; sourceTree = "<group>"; };
 		5C10CA102EF3A00100AB12C2 /* ScreenLockModule.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = ScreenLockModule.m; path = AnythingLLM/ScreenLockModule.m; sourceTree = "<group>"; };
+		5E01428B4E51E39CBC5D2180 /* Pods-AnythingLLM-AnythingLLMTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AnythingLLM-AnythingLLMTests.debug.xcconfig"; path = "Target Support Files/Pods-AnythingLLM-AnythingLLMTests/Pods-AnythingLLM-AnythingLLMTests.debug.xcconfig"; sourceTree = "<group>"; };
+		79A3B9EA89EFE88FA274FD1C /* libPods-AnythingLLM-AnythingLLMTests.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-AnythingLLM-AnythingLLMTests.a"; sourceTree = BUILT_PRODUCTS_DIR; };
 		7A5C0DE02F1B400100AB12D1 /* SharedContentModule.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = SharedContentModule.h; path = AnythingLLM/SharedContentModule.h; sourceTree = "<group>"; };
 		7A5C0DE32F1B400100AB12D2 /* SharedContentModule.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = SharedContentModule.m; path = AnythingLLM/SharedContentModule.m; sourceTree = "<group>"; };
+		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = AnythingLLM/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		901EC397F4F1269FEF09F577 /* AnythingLLMIntents.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AnythingLLMIntents.swift; path = AnythingLLM/Siri/AnythingLLMIntents.swift; sourceTree = "<group>"; };
+		9AFDBE64E7DA788126C3BD40 /* VectorBox.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = VectorBox.swift; path = AnythingLLM/VectorBox.swift; sourceTree = "<group>"; };
+		A85081962D6255F000BDE4BC /* KeepAwakeModule.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = KeepAwakeModule.h; path = AnythingLLM/KeepAwakeModule.h; sourceTree = "<group>"; };
+		A85081972D6255F000BDE4BC /* KeepAwakeModule.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = KeepAwakeModule.m; path = AnythingLLM/KeepAwakeModule.m; sourceTree = "<group>"; };
 		A8894CE12D0E02AF00FA6CAC /* GoogleService-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
 		A88DF87D2D0B6F7400239E77 /* DeviceInfoModule.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = DeviceInfoModule.h; path = AnythingLLM/DeviceInfoModule.h; sourceTree = "<group>"; };
 		A88DF87E2D0B6F7400239E77 /* DeviceInfoModule.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = DeviceInfoModule.m; path = AnythingLLM/DeviceInfoModule.m; sourceTree = "<group>"; };
+		B06A8A30D84B92228179CAA4 /* SwiftModules.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = SwiftModules.m; path = AnythingLLM/SwiftModules.m; sourceTree = "<group>"; };
 		B2B1B50A483B5EBA13F9E622 /* libPods-AnythingLLM.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-AnythingLLM.a"; sourceTree = BUILT_PRODUCTS_DIR; };
-		C4FD69AC6EA2DCF5F09D426E /* Pods-AnythingLLM-AnythingLLMTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AnythingLLM-AnythingLLMTests.release.xcconfig"; path = "Target Support Files/Pods-AnythingLLM-AnythingLLMTests/Pods-AnythingLLM-AnythingLLMTests.release.xcconfig"; sourceTree = "<group>"; };
-		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
 		C1A5D1592F90000100C1A5D1 /* ClashDisplay-Medium.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; name = "ClashDisplay-Medium.ttf"; path = "../src/assets/fonts/ClashDisplay-Medium.ttf"; sourceTree = "<group>"; };
+		C4A1D0012E9B000100A1B2C3 /* LoopbackAuthModule.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = LoopbackAuthModule.h; path = AnythingLLM/LoopbackAuthModule.h; sourceTree = "<group>"; };
+		C4A1D0022E9B000100A1B2C3 /* LoopbackAuthModule.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = LoopbackAuthModule.m; path = AnythingLLM/LoopbackAuthModule.m; sourceTree = "<group>"; };
+		C4FD69AC6EA2DCF5F09D426E /* Pods-AnythingLLM-AnythingLLMTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AnythingLLM-AnythingLLMTests.release.xcconfig"; path = "Target Support Files/Pods-AnythingLLM-AnythingLLMTests/Pods-AnythingLLM-AnythingLLMTests.release.xcconfig"; sourceTree = "<group>"; };
+		CD05C5316F98BFE29EAE65B1 /* SiriModule.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SiriModule.swift; path = AnythingLLM/Siri/SiriModule.swift; sourceTree = "<group>"; };
+		DDDBF967E19ADB4746D43140 /* AnythingLLM-Bridging-Header.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "AnythingLLM-Bridging-Header.h"; path = "AnythingLLM/AnythingLLM-Bridging-Header.h"; sourceTree = "<group>"; };
+		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
 		F6E78A942BFFAF1A00968174 /* MaterialCommunityIcons.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; name = MaterialCommunityIcons.ttf; path = "../node_modules/react-native-vector-icons/Fonts/MaterialCommunityIcons.ttf"; sourceTree = "<group>"; };
 		F6FDF0F62BF10215004D619B /* MaterialIcons.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; name = MaterialIcons.ttf; path = "../node_modules/react-native-vector-icons/Fonts/MaterialIcons.ttf"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -125,6 +138,12 @@
 				A88DF87E2D0B6F7400239E77 /* DeviceInfoModule.m */,
 				A88DF87D2D0B6F7400239E77 /* DeviceInfoModule.h */,
 				A8894CE12D0E02AF00FA6CAC /* GoogleService-Info.plist */,
+				AB5BCF1601B63E0EEA9FBE21 /* Siri */,
+				0E7A1A55B1F8DD9C3EB80585 /* PdfParserModule.swift */,
+				9AFDBE64E7DA788126C3BD40 /* VectorBox.swift */,
+				41F3927C20E560EA96CD688F /* WebScraperModule.swift */,
+				B06A8A30D84B92228179CAA4 /* SwiftModules.m */,
+				DDDBF967E19ADB4746D43140 /* AnythingLLM-Bridging-Header.h */,
 			);
 			name = AnythingLLM;
 			sourceTree = "<group>";
@@ -176,6 +195,16 @@
 				00E356EE1AD99517003FC87E /* AnythingLLMTests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		AB5BCF1601B63E0EEA9FBE21 /* Siri */ = {
+			isa = PBXGroup;
+			children = (
+				901EC397F4F1269FEF09F577 /* AnythingLLMIntents.swift */,
+				CD05C5316F98BFE29EAE65B1 /* SiriModule.swift */,
+				38809951A0EE16F87C82EE6A /* SiriRequestBroker.swift */,
+			);
+			name = Siri;
 			sourceTree = "<group>";
 		};
 		BBD78D7AC51CEA395F1C20DB /* Pods */ = {
@@ -231,6 +260,7 @@
 				13B07F871A680F5B00A75B9A /* Sources */,
 				13B07F8C1A680F5B00A75B9A /* Frameworks */,
 				13B07F8E1A680F5B00A75B9A /* Resources */,
+				32589C1D7F0F2D5E3910D067 /* Copy optional resources */,
 				00DD1BFF1BD5951E006B06BC /* Bundle React Native code and images */,
 				ADBCA33212FF8A04B1BD4BB1 /* [CP] Embed Pods Frameworks */,
 				E160EEA1032A218275CDB310 /* [CP] Copy Pods Resources */,
@@ -294,10 +324,8 @@
 			buildActionMask = 2147483647;
 			files = (
 				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
-				A8894CE22D0E02AF00FA6CAC /* GoogleService-Info.plist in Resources */,
 				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
 				1C5077855E738169D7580281 /* PrivacyInfo.xcprivacy in Resources */,
-				C1A5D15A2F90000100C1A5D1 /* ClashDisplay-Medium.ttf in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -319,6 +347,25 @@
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
 			shellScript = "set -e\n\nWITH_ENVIRONMENT=\"../node_modules/react-native/scripts/xcode/with-environment.sh\"\nREACT_NATIVE_XCODE=\"../node_modules/react-native/scripts/react-native-xcode.sh\"\n\n/bin/sh -c \"$WITH_ENVIRONMENT $REACT_NATIVE_XCODE\"\n";
+		};
+		32589C1D7F0F2D5E3910D067 /* Copy optional resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Copy optional resources";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# Files that are not in git: the Firebase config and the licensed brand font. The app runs without them.\nfor file in \"$SRCROOT/GoogleService-Info.plist\" \"$SRCROOT/../src/assets/fonts/ClashDisplay-Medium.ttf\"; do\n  if [ -f \"$file\" ]; then\n    cp \"$file\" \"$TARGET_BUILD_DIR/$UNLOCALIZED_RESOURCES_FOLDER_PATH/\"\n  else\n    echo \"warning: $(basename \"$file\") not found, building without it\"\n  fi\ndone\n";
 		};
 		7B83BCE7F1CB91047C04F951 /* [CP] Embed Pods Frameworks */ = {
 			isa = PBXShellScriptBuildPhase;
@@ -472,6 +519,13 @@
 				A88DF8802D0B6F7400239E77 /* DeviceInfoModule.m in Sources */,
 				13B07FBC1A68108700A75B9A /* AppDelegate.mm in Sources */,
 				13B07FC11A68108700A75B9A /* main.m in Sources */,
+				24C4EB649E46F68A6FB1B786 /* AnythingLLMIntents.swift in Sources */,
+				1AFFFF98FCE013243632AC81 /* SiriModule.swift in Sources */,
+				F1A02A6CCA43E4B7BE2315FB /* SiriRequestBroker.swift in Sources */,
+				FB5CBE0FB29211DF723287C9 /* PdfParserModule.swift in Sources */,
+				B6D8786E187FEC593C6FA754 /* VectorBox.swift in Sources */,
+				CBB5A1BD56CEE5E733089879 /* WebScraperModule.swift in Sources */,
+				C44F06D98154584BF986968E /* SwiftModules.m in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -498,13 +552,13 @@
 					"$(inherited)",
 				);
 				INFOPLIST_FILE = AnythingLLMTests/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 13.4;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 					"@loader_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.1.0;
+				MARKETING_VERSION = 1.4.0;
 				OTHER_LDFLAGS = (
 					"-ObjC",
 					"-lc++",
@@ -525,13 +579,13 @@
 				CURRENT_PROJECT_VERSION = 71;
 				DEVELOPMENT_TEAM = MYXGXY23Y6;
 				INFOPLIST_FILE = AnythingLLMTests/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 13.4;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 					"@loader_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.1.0;
+				MARKETING_VERSION = 1.4.0;
 				OTHER_LDFLAGS = (
 					"-ObjC",
 					"-lc++",
@@ -556,12 +610,12 @@
 				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = MYXGXY23Y6;
 				ENABLE_BITCODE = NO;
 				INFOPLIST_FILE = AnythingLLM/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.1.0;
+				MARKETING_VERSION = 1.4.0;
 				OTHER_CPLUSPLUSFLAGS = (
 					"$(OTHER_CFLAGS)",
 					"-DFOLLY_NO_CONFIG",
@@ -583,6 +637,7 @@
 				SUPPORTS_MACCATALYST = NO;
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_OBJC_BRIDGING_HEADER = "AnythingLLM/AnythingLLM-Bridging-Header.h";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -602,12 +657,12 @@
 				DEVELOPMENT_TEAM = MYXGXY23Y6;
 				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = MYXGXY23Y6;
 				INFOPLIST_FILE = AnythingLLM/Info.plist;
-				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.1.0;
+				MARKETING_VERSION = 1.4.0;
 				OTHER_CPLUSPLUSFLAGS = (
 					"$(OTHER_CFLAGS)",
 					"-DFOLLY_NO_CONFIG",
@@ -629,6 +684,7 @@
 				SUPPORTS_MACCATALYST = NO;
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_OBJC_BRIDGING_HEADER = "AnythingLLM/AnythingLLM-Bridging-Header.h";
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				VERSIONING_SYSTEM = "apple-generic";
@@ -697,7 +753,7 @@
 					"${PODS_CONFIGURATION_BUILD_DIR}/React-graphics/React_graphics.framework/Headers",
 					"${PODS_CONFIGURATION_BUILD_DIR}/React-graphics/React_graphics.framework/Headers/react/renderer/graphics/platform/ios",
 				);
-				IPHONEOS_DEPLOYMENT_TARGET = 13.4;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
 				LD_RUNPATH_SEARCH_PATHS = (
 					/usr/lib/swift,
 					"$(inherited)",
@@ -784,7 +840,7 @@
 					"${PODS_CONFIGURATION_BUILD_DIR}/React-graphics/React_graphics.framework/Headers",
 					"${PODS_CONFIGURATION_BUILD_DIR}/React-graphics/React_graphics.framework/Headers/react/renderer/graphics/platform/ios",
 				);
-				IPHONEOS_DEPLOYMENT_TARGET = 13.4;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
 				LD_RUNPATH_SEARCH_PATHS = (
 					/usr/lib/swift,
 					"$(inherited)",

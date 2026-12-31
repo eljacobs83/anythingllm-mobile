@@ -111,7 +111,9 @@
       "android_only": "Androidのみ",
       "description_available": "任意のアプリでテキストを選択したときに表示されるメニューに「AnythingLLMで質問」を追加します。選択したモデルを使用して、書いている内容を磨く、短縮、修正したり、読んでいる内容を要約、説明、調査したりするために使用できます。",
       "description_unavailable": "Androidでは、任意のアプリでテキストを選択したときに表示されるメニューにAnythingLLMが表示され、選択したモデルで編集または要約できます。iOSはアプリにこのフックを提供しません。",
-      "assistant": "デバイスアシスタント"
+      "assistant": "デバイスアシスタント",
+      "siri": "Siriとショートカット",
+      "siri_description": "「{{ask}}」と言うと、Siriが質問を聞き取り、回答を読み上げます。「{{talk}}」と言うと、すぐに話しかけられる新しいチャットが開きます。デバイス上のモデルが回答するには、アプリを開く必要があります。どちらもショートカットアプリのアクションとして使えます。フレーズは英語です。"
     },
     "assistant": {
       "page_title": "デバイスアシスタント",
@@ -1537,5 +1539,8 @@
     "connect_message": null,
     "connect_confirm": null,
     "connect_invalid": null
+  },
+  "siri": {
+    "answer_in_app": "回答はAnythingLLMで確認できます。"
   }
 }

@@ -111,7 +111,9 @@
       "android_only": "Tylko na Androidzie",
       "description_available": "Dodaje \"Zapytaj za pomocą AnythingLLM\" do menu, które pojawia się po wybraniu tekstu w dowolnej aplikacji. Użyj go, aby dopracować, skrócić lub naprawić to, co piszesz, lub aby podsumować, wyjaśnić i zbadać to, co czytasz - z wybranym tutaj modelem.",
       "description_unavailable": "Na Androidzie AnythingLLM może pojawić się w menu, które pojawia się po wybraniu tekstu w dowolnej aplikacji, aby edytować lub podsumować go wybranym modelem. iOS nie udostępnia aplikacjom tego punktu zaczepienia.",
-      "assistant": "Asystent urządzenia"
+      "assistant": "Asystent urządzenia",
+      "siri": "Siri i Skróty",
+      "siri_description": "Powiedz \"{{ask}}\", a Siri zapyta o Twoje pytanie i odczyta odpowiedź. Powiedz \"{{talk}}\", aby otworzyć nowy czat, który od razu słucha. Modele na urządzeniu muszą otworzyć aplikację, aby odpowiedzieć. Obie funkcje są też czynnościami w aplikacji Skróty. Frazy są po angielsku."
     },
     "assistant": {
       "page_title": "Asystent urządzenia",
@@ -1678,5 +1680,8 @@
     "connect_message": null,
     "connect_confirm": null,
     "connect_invalid": null
+  },
+  "siri": {
+    "answer_in_app": "Odpowiedź znajduje się w AnythingLLM."
   }
 }

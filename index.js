@@ -16,6 +16,7 @@ import {hydrateThemePreference} from './src/utils/themePreference';
 import {hydrateLanguage} from './src/i18n';
 import notifee from '@notifee/react-native';
 import {name as appName} from './app.json';
+import {registerSiri} from './src/siri';
 import {SCHEDULED_JOBS_HEADLESS_TASK} from './src/utils/ScheduledJobs/headlessTask';
 
 hydrateLanguage();
@@ -47,3 +48,7 @@ AppRegistry.registerComponent('AnythingLLMQuickContext', () => require('./src/qu
 // Digital assistant overlay (Android): opened by the assist gesture once AnythingLLM is the default assistant app.
 // Rendered by assistant/AssistantActivity.kt in the same JS runtime as the main app.
 AppRegistry.registerComponent('AnythingLLMAssistant', () => require('./src/assistant/AssistantApp').default);
+
+// Siri and Shortcuts (iOS): "Ask AnythingLLM" can start the app in the background to answer a question, so its
+// requests are handled here rather than in App. See src/siri.
+registerSiri();

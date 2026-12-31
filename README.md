@@ -159,7 +159,7 @@ Basically imagine Openclaw or Hermes agent, but fully on-device first, with all 
 ### Supported Operating Systems
 
 - [x] Android
-- [ ] iOS
+- [ ] iOS (experimental, build from source - see [DEVELOPMENT.md](./DEVELOPMENT.md#ios))
 
 ## 🛠️ Development
 

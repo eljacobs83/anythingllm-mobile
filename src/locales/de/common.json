@@ -111,7 +111,9 @@
       "android_only": "Nur Android",
       "description_available": "Fügt \"Mit AnythingLLM fragen\" zu dem Menü hinzu, das angezeigt wird, wenn Sie Text in einer App auswählen. Verwenden Sie es, um das zu verfeinern, zu verkürzen oder zu korrigieren, was Sie schreiben, oder um das zusammenzufassen, zu erklären und zu recherchieren, was Sie lesen - mit dem Modell Ihrer Wahl.",
       "description_unavailable": "Auf Android kann AnythingLLM im Menü angezeigt werden, das angezeigt wird, wenn Sie Text in einer App auswählen, um es mit Ihrem ausgewählten Modell zu bearbeiten oder zusammenzufassen. iOS bietet Apps diesen Hook nicht.",
-      "assistant": "Geräte-Assistent"
+      "assistant": "Geräte-Assistent",
+      "siri": "Siri und Kurzbefehle",
+      "siri_description": "Sagen Sie \"{{ask}}\", dann fragt Siri nach Ihrer Frage und liest die Antwort vor. Mit \"{{talk}}\" öffnen Sie einen neuen Chat, der sofort zuhört. Modelle auf dem Gerät müssen zum Antworten die App öffnen. Beides gibt es auch als Aktion in der App Kurzbefehle. Die Sätze sind auf Englisch."
     },
     "assistant": {
       "page_title": "Geräte-Assistent",
@@ -1584,5 +1586,8 @@
     "connect_message": null,
     "connect_confirm": null,
     "connect_invalid": null
+  },
+  "siri": {
+    "answer_in_app": "Die Antwort steht in AnythingLLM."
   }
 }

@@ -111,7 +111,9 @@
       "android_only": "Android only",
       "description_available": "Adds \"Ask with AnythingLLM\" to the menu that appears when you select text in any app. Use it to polish, shorten or fix what you are writing, or to summarize, explain and research what you are reading - with whichever model you have selected here.",
       "description_unavailable": "On Android, AnythingLLM can appear in the menu that shows when you select text in any app, to edit or summarize it with your chosen model. iOS does not offer apps this hook.",
-      "assistant": "Device Assistant"
+      "assistant": "Device Assistant",
+      "siri": "Siri and Shortcuts",
+      "siri_description": "Say \"{{ask}}\" and Siri asks for your question, then reads out the answer. Say \"{{talk}}\" to open a new chat that is already listening. On-device models have to open the app to answer. Both are also actions in the Shortcuts app. The phrases are in English."
     },
     "assistant": {
       "page_title": "Device Assistant",
@@ -1584,5 +1586,8 @@
     "connect_message": "This link pairs this device with the AnythingLLM instance at {{host}}. Only continue if you opened it from your own AnythingLLM.",
     "connect_confirm": "Connect",
     "connect_invalid": "This AnythingLLM connection link is invalid or incomplete. Scan the QR code again."
+  },
+  "siri": {
+    "answer_in_app": "The answer is in AnythingLLM."
   }
 }
