@@ -34,7 +34,8 @@ The deployment target is iOS 15.1. Siri support needs iOS 16.4 or later.
 - **Signing**: the project is set up for the upstream team. To run on a device, open
   `ios/AnythingLLM.xcworkspace`, choose your own team under *Signing & Capabilities*, turn on automatic signing and
   change the bundle identifier. The simulator needs none of this.
-- **Optional files**: `GoogleService-Info.plist` (in `ios/`; telemetry stays off without it) and
+- **Optional files**: `GoogleService-Info.plist` (in `ios/`; telemetry stays off without it; run
+  `pod install` again after adding it) and
   `src/assets/fonts/ClashDisplay-Medium.ttf` are not in git. The build copies them if they exist.
 - **CI**: `.github/workflows/ios.yml` builds the app for the simulator, unsigned, and uploads the resolved
   `Podfile.lock`.

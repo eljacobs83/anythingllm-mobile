@@ -257,10 +257,10 @@
 			buildConfigurationList = 13B07F931A680F5B00A75B9A /* Build configuration list for PBXNativeTarget "AnythingLLM" */;
 			buildPhases = (
 				F80EF0E8F479FD68AB20A0E0 /* [CP] Check Pods Manifest.lock */,
+				32589C1D7F0F2D5E3910D067 /* Copy optional resources */,
 				13B07F871A680F5B00A75B9A /* Sources */,
 				13B07F8C1A680F5B00A75B9A /* Frameworks */,
 				13B07F8E1A680F5B00A75B9A /* Resources */,
-				32589C1D7F0F2D5E3910D067 /* Copy optional resources */,
 				00DD1BFF1BD5951E006B06BC /* Bundle React Native code and images */,
 				ADBCA33212FF8A04B1BD4BB1 /* [CP] Embed Pods Frameworks */,
 				E160EEA1032A218275CDB310 /* [CP] Copy Pods Resources */,
@@ -365,7 +365,7 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "# Files that are not in git: the Firebase config and the licensed brand font. The app runs without them.\nfor file in \"$SRCROOT/GoogleService-Info.plist\" \"$SRCROOT/../src/assets/fonts/ClashDisplay-Medium.ttf\"; do\n  if [ -f \"$file\" ]; then\n    cp \"$file\" \"$TARGET_BUILD_DIR/$UNLOCALIZED_RESOURCES_FOLDER_PATH/\"\n  else\n    echo \"warning: $(basename \"$file\") not found, building without it\"\n  fi\ndone\n";
+			shellScript = "# Files that are not in git: the Firebase config and the licensed brand font. The app runs without them.\n# First, because the Firebase build steps read the config from the built app.\nmkdir -p \"$TARGET_BUILD_DIR/$UNLOCALIZED_RESOURCES_FOLDER_PATH\"\nfor file in \"$SRCROOT/GoogleService-Info.plist\" \"$SRCROOT/../src/assets/fonts/ClashDisplay-Medium.ttf\"; do\n  if [ -f \"$file\" ]; then\n    cp \"$file\" \"$TARGET_BUILD_DIR/$UNLOCALIZED_RESOURCES_FOLDER_PATH/\"\n  else\n    echo \"warning: $(basename \"$file\") not found, building without it\"\n  fi\ndone\n";
 		};
 		7B83BCE7F1CB91047C04F951 /* [CP] Embed Pods Frameworks */ = {
 			isa = PBXShellScriptBuildPhase;
@@ -637,6 +637,7 @@
 				SUPPORTS_MACCATALYST = NO;
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_ENABLE_EXPLICIT_MODULES = NO;
 				SWIFT_OBJC_BRIDGING_HEADER = "AnythingLLM/AnythingLLM-Bridging-Header.h";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_VERSION = 5.0;
@@ -684,6 +685,7 @@
 				SUPPORTS_MACCATALYST = NO;
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_ENABLE_EXPLICIT_MODULES = NO;
 				SWIFT_OBJC_BRIDGING_HEADER = "AnythingLLM/AnythingLLM-Bridging-Header.h";
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";

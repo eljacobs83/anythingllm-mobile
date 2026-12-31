@@ -1,3 +1,8 @@
+const fs = require('fs');
+const path = require('path');
+
+const hasFirebaseConfig = fs.existsSync(path.join(__dirname, 'ios/GoogleService-Info.plist'));
+
 module.exports = {
   project: {
     ios: {},
@@ -11,6 +16,17 @@ module.exports = {
         ios: null,
       },
     },
+    // Its build step uploads debug symbols, and fails the build without a Firebase config. Run `pod install` again
+    // after adding or removing the config.
+    ...(hasFirebaseConfig
+      ? {}
+      : {
+          '@react-native-firebase/crashlytics': {
+            platforms: {
+              ios: {scriptPhases: []},
+            },
+          },
+        }),
   },
   assets: ['./src/assets/fonts'],
 };
