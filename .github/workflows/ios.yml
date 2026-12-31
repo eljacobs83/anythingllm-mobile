@@ -72,7 +72,7 @@ jobs:
             exit 1
           fi
       - name: Test
-        if: always()
+        if: always() && env.SIMULATOR != ''
         working-directory: ios
         run: |
           set -o pipefail

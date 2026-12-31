@@ -14,7 +14,6 @@
 		1AFFFF98FCE013243632AC81 /* SiriModule.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD05C5316F98BFE29EAE65B1 /* SiriModule.swift */; };
 		1C5077855E738169D7580281 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 56D1BD968C32BD43D7C02874 /* PrivacyInfo.xcprivacy */; };
 		24C4EB649E46F68A6FB1B786 /* AnythingLLMIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 901EC397F4F1269FEF09F577 /* AnythingLLMIntents.swift */; };
-		4ED163923B61D533CFFDFB99 /* DeviceModules.swift in Sources */ = {isa = PBXBuildFile; fileRef = 341DC6DDA8E3B6BB3CAB13E4 /* DeviceModules.swift */; };
 		5C10CA112EF3A00100AB12C3 /* ScreenLockModule.h in Sources */ = {isa = PBXBuildFile; fileRef = 5C10CA0F2EF3A00100AB12C1 /* ScreenLockModule.h */; };
 		5C10CA122EF3A00100AB12C4 /* ScreenLockModule.m in Sources */ = {isa = PBXBuildFile; fileRef = 5C10CA102EF3A00100AB12C2 /* ScreenLockModule.m */; };
 		7A5C0DE12F1B400100AB12D3 /* SharedContentModule.h in Sources */ = {isa = PBXBuildFile; fileRef = 7A5C0DE02F1B400100AB12D1 /* SharedContentModule.h */; };
@@ -57,7 +56,6 @@
 		13B07FB71A68108700A75B9A /* main.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = main.m; path = AnythingLLM/main.m; sourceTree = "<group>"; };
 		2502009346FB84D4290094D7 /* Pods-AnythingLLM.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AnythingLLM.release.xcconfig"; path = "Target Support Files/Pods-AnythingLLM/Pods-AnythingLLM.release.xcconfig"; sourceTree = "<group>"; };
 		340A2151750B488EE0567E04 /* Pods-AnythingLLM.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AnythingLLM.debug.xcconfig"; path = "Target Support Files/Pods-AnythingLLM/Pods-AnythingLLM.debug.xcconfig"; sourceTree = "<group>"; };
-		341DC6DDA8E3B6BB3CAB13E4 /* DeviceModules.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DeviceModules.swift; path = AnythingLLM/DeviceModules.swift; sourceTree = "<group>"; };
 		38809951A0EE16F87C82EE6A /* SiriRequestBroker.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SiriRequestBroker.swift; path = AnythingLLM/Siri/SiriRequestBroker.swift; sourceTree = "<group>"; };
 		41F3927C20E560EA96CD688F /* WebScraperModule.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = WebScraperModule.swift; path = AnythingLLM/WebScraperModule.swift; sourceTree = "<group>"; };
 		56D1BD968C32BD43D7C02874 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xml; name = PrivacyInfo.xcprivacy; path = AnythingLLM/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
@@ -146,7 +144,6 @@
 				41F3927C20E560EA96CD688F /* WebScraperModule.swift */,
 				B06A8A30D84B92228179CAA4 /* SwiftModules.m */,
 				DDDBF967E19ADB4746D43140 /* AnythingLLM-Bridging-Header.h */,
-				341DC6DDA8E3B6BB3CAB13E4 /* DeviceModules.swift */,
 			);
 			name = AnythingLLM;
 			sourceTree = "<group>";
@@ -529,7 +526,6 @@
 				B6D8786E187FEC593C6FA754 /* VectorBox.swift in Sources */,
 				CBB5A1BD56CEE5E733089879 /* WebScraperModule.swift in Sources */,
 				C44F06D98154584BF986968E /* SwiftModules.m in Sources */,
-				4ED163923B61D533CFFDFB99 /* DeviceModules.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

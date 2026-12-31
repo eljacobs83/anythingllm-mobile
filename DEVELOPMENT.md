@@ -39,7 +39,8 @@ The deployment target is iOS 15.1. Siri support needs iOS 16.4 or later.
   `src/assets/fonts/ClashDisplay-Medium.ttf` are not in git. The build copies them if they exist.
 - **CI**: `.github/workflows/ios.yml` builds the app for the simulator, unsigned, and uploads the resolved
   `Podfile.lock`.
-- Android's text-selection card, device assistant and share target have no iOS counterpart in this project.
+- Android's text-selection card, device assistant, alarms and scheduled jobs have no iOS counterpart in this
+  project. Short pop-up messages (toasts) do not show on iOS either.
 
 ### Siri and Shortcuts
 
