@@ -25,3 +25,17 @@ RCT_EXTERN_METHOD(resetVectorsForWorkspace:(NSString *)slug resolver:(RCTPromise
 RCT_EXTERN_METHOD(deleteVectorsByIds:(NSArray *)ids resolver:(RCTPromiseResolveBlock)resolve rejecter:(RCTPromiseRejectBlock)reject)
 RCT_EXTERN_METHOD(reset:(RCTPromiseResolveBlock)resolve rejecter:(RCTPromiseRejectBlock)reject)
 @end
+
+@interface RCT_EXTERN_MODULE(KeepAwakeModule, NSObject)
+RCT_EXTERN_METHOD(activate)
+RCT_EXTERN_METHOD(deactivate)
+@end
+
+@interface RCT_EXTERN_MODULE(ScreenLockModule, NSObject)
+RCT_EXTERN_METHOD(isLocked:(RCTPromiseResolveBlock)resolve rejecter:(RCTPromiseRejectBlock)reject)
+@end
+
+@interface RCT_EXTERN_MODULE(DeviceInfoModule, NSObject)
+RCT_EXTERN_METHOD(getCPUInfo:(RCTPromiseResolveBlock)resolve rejecter:(RCTPromiseRejectBlock)reject)
+RCT_EXTERN_METHOD(getMemoryInfo:(RCTPromiseResolveBlock)resolve rejecter:(RCTPromiseRejectBlock)reject)
+@end

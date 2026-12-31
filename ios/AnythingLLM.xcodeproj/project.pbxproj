@@ -7,13 +7,14 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		00E356F31AD99517003FC87E /* AnythingLLMTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 00E356F21AD99517003FC87E /* AnythingLLMTests.m */; };
 		13B07FBC1A68108700A75B9A /* AppDelegate.mm in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB01A68108700A75B9A /* AppDelegate.mm */; };
 		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
 		13B07FC11A68108700A75B9A /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 13B07FB71A68108700A75B9A /* main.m */; };
+		1ADFF8BC2FAFB1CC4C421B6A /* SiriRequestTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FEEBE414F872ABAE59F2BEC2 /* SiriRequestTests.swift */; };
 		1AFFFF98FCE013243632AC81 /* SiriModule.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD05C5316F98BFE29EAE65B1 /* SiriModule.swift */; };
 		1C5077855E738169D7580281 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 56D1BD968C32BD43D7C02874 /* PrivacyInfo.xcprivacy */; };
 		24C4EB649E46F68A6FB1B786 /* AnythingLLMIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 901EC397F4F1269FEF09F577 /* AnythingLLMIntents.swift */; };
+		4ED163923B61D533CFFDFB99 /* DeviceModules.swift in Sources */ = {isa = PBXBuildFile; fileRef = 341DC6DDA8E3B6BB3CAB13E4 /* DeviceModules.swift */; };
 		5C10CA112EF3A00100AB12C3 /* ScreenLockModule.h in Sources */ = {isa = PBXBuildFile; fileRef = 5C10CA0F2EF3A00100AB12C1 /* ScreenLockModule.h */; };
 		5C10CA122EF3A00100AB12C4 /* ScreenLockModule.m in Sources */ = {isa = PBXBuildFile; fileRef = 5C10CA102EF3A00100AB12C2 /* ScreenLockModule.m */; };
 		7A5C0DE12F1B400100AB12D3 /* SharedContentModule.h in Sources */ = {isa = PBXBuildFile; fileRef = 7A5C0DE02F1B400100AB12D1 /* SharedContentModule.h */; };
@@ -47,7 +48,6 @@
 /* Begin PBXFileReference section */
 		00E356EE1AD99517003FC87E /* AnythingLLMTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AnythingLLMTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		00E356F11AD99517003FC87E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		00E356F21AD99517003FC87E /* AnythingLLMTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AnythingLLMTests.m; sourceTree = "<group>"; };
 		0E7A1A55B1F8DD9C3EB80585 /* PdfParserModule.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PdfParserModule.swift; path = AnythingLLM/PdfParserModule.swift; sourceTree = "<group>"; };
 		13B07F961A680F5B00A75B9A /* AnythingLLM.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AnythingLLM.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		13B07FAF1A68108700A75B9A /* AppDelegate.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = AppDelegate.h; path = AnythingLLM/AppDelegate.h; sourceTree = "<group>"; };
@@ -57,6 +57,7 @@
 		13B07FB71A68108700A75B9A /* main.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = main.m; path = AnythingLLM/main.m; sourceTree = "<group>"; };
 		2502009346FB84D4290094D7 /* Pods-AnythingLLM.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AnythingLLM.release.xcconfig"; path = "Target Support Files/Pods-AnythingLLM/Pods-AnythingLLM.release.xcconfig"; sourceTree = "<group>"; };
 		340A2151750B488EE0567E04 /* Pods-AnythingLLM.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-AnythingLLM.debug.xcconfig"; path = "Target Support Files/Pods-AnythingLLM/Pods-AnythingLLM.debug.xcconfig"; sourceTree = "<group>"; };
+		341DC6DDA8E3B6BB3CAB13E4 /* DeviceModules.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DeviceModules.swift; path = AnythingLLM/DeviceModules.swift; sourceTree = "<group>"; };
 		38809951A0EE16F87C82EE6A /* SiriRequestBroker.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SiriRequestBroker.swift; path = AnythingLLM/Siri/SiriRequestBroker.swift; sourceTree = "<group>"; };
 		41F3927C20E560EA96CD688F /* WebScraperModule.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = WebScraperModule.swift; path = AnythingLLM/WebScraperModule.swift; sourceTree = "<group>"; };
 		56D1BD968C32BD43D7C02874 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xml; name = PrivacyInfo.xcprivacy; path = AnythingLLM/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
@@ -85,6 +86,7 @@
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
 		F6E78A942BFFAF1A00968174 /* MaterialCommunityIcons.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; name = MaterialCommunityIcons.ttf; path = "../node_modules/react-native-vector-icons/Fonts/MaterialCommunityIcons.ttf"; sourceTree = "<group>"; };
 		F6FDF0F62BF10215004D619B /* MaterialIcons.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; name = MaterialIcons.ttf; path = "../node_modules/react-native-vector-icons/Fonts/MaterialIcons.ttf"; sourceTree = "<group>"; };
+		FEEBE414F872ABAE59F2BEC2 /* SiriRequestTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = SiriRequestTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -110,8 +112,8 @@
 		00E356EF1AD99517003FC87E /* AnythingLLMTests */ = {
 			isa = PBXGroup;
 			children = (
-				00E356F21AD99517003FC87E /* AnythingLLMTests.m */,
 				00E356F01AD99517003FC87E /* Supporting Files */,
+				FEEBE414F872ABAE59F2BEC2 /* SiriRequestTests.swift */,
 			);
 			path = AnythingLLMTests;
 			sourceTree = "<group>";
@@ -144,6 +146,7 @@
 				41F3927C20E560EA96CD688F /* WebScraperModule.swift */,
 				B06A8A30D84B92228179CAA4 /* SwiftModules.m */,
 				DDDBF967E19ADB4746D43140 /* AnythingLLM-Bridging-Header.h */,
+				341DC6DDA8E3B6BB3CAB13E4 /* DeviceModules.swift */,
 			);
 			name = AnythingLLM;
 			sourceTree = "<group>";
@@ -499,7 +502,7 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				00E356F31AD99517003FC87E /* AnythingLLMTests.m in Sources */,
+				1ADFF8BC2FAFB1CC4C421B6A /* SiriRequestTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -526,6 +529,7 @@
 				B6D8786E187FEC593C6FA754 /* VectorBox.swift in Sources */,
 				CBB5A1BD56CEE5E733089879 /* WebScraperModule.swift in Sources */,
 				C44F06D98154584BF986968E /* SwiftModules.m in Sources */,
+				4ED163923B61D533CFFDFB99 /* DeviceModules.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -545,6 +549,7 @@
 			baseConfigurationReference = 5E01428B4E51E39CBC5D2180 /* Pods-AnythingLLM-AnythingLLMTests.debug.xcconfig */;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_MODULES = YES;
 				CURRENT_PROJECT_VERSION = 71;
 				DEVELOPMENT_TEAM = MYXGXY23Y6;
 				GCC_PREPROCESSOR_DEFINITIONS = (
@@ -566,6 +571,7 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AnythingLLM.app/AnythingLLM";
 			};
 			name = Debug;
@@ -575,6 +581,7 @@
 			baseConfigurationReference = C4FD69AC6EA2DCF5F09D426E /* Pods-AnythingLLM-AnythingLLMTests.release.xcconfig */;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_MODULES = YES;
 				COPY_PHASE_STRIP = NO;
 				CURRENT_PROJECT_VERSION = 71;
 				DEVELOPMENT_TEAM = MYXGXY23Y6;
@@ -593,6 +600,7 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
 				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_VERSION = 5.0;
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AnythingLLM.app/AnythingLLM";
 			};
 			name = Release;
@@ -637,7 +645,6 @@
 				SUPPORTS_MACCATALYST = NO;
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
-				SWIFT_ENABLE_EXPLICIT_MODULES = NO;
 				SWIFT_OBJC_BRIDGING_HEADER = "AnythingLLM/AnythingLLM-Bridging-Header.h";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
 				SWIFT_VERSION = 5.0;
@@ -685,7 +692,6 @@
 				SUPPORTS_MACCATALYST = NO;
 				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
 				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
-				SWIFT_ENABLE_EXPLICIT_MODULES = NO;
 				SWIFT_OBJC_BRIDGING_HEADER = "AnythingLLM/AnythingLLM-Bridging-Header.h";
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";

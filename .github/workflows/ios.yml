@@ -49,27 +49,15 @@ jobs:
           set -o pipefail
           xcodebuild -workspace AnythingLLM.xcworkspace -scheme AnythingLLM -configuration Release \
             -sdk iphonesimulator -destination 'generic/platform=iOS Simulator' -derivedDataPath build \
-            ARCHS=arm64 CODE_SIGNING_ALLOWED=NO build | tee xcodebuild.log | grep -E "error:|warning: .*AnythingLLM/|\*\* " || {
+            ARCHS=arm64 CODE_SIGNING_ALLOWED=NO ENABLE_TESTABILITY=YES build | tee xcodebuild.log | grep -E "error:|warning: .*AnythingLLM/|\*\* " || {
               grep -nE "error:|fatal error|^Undefined symbols|duplicate symbol" -A8 xcodebuild.log | tail -200; exit 1; }
-      - name: Debug App Intents
-        if: always()
-        working-directory: ios
-        run: |
-          xcodebuild -version
-          grep -n -B14 -A6 "RCTDeprecation' in AST file" xcodebuild.log | cut -c1-1200 | head -80 || true
-          echo =====; grep -n -B12 -m1 "Unable to parse extract.actionsdata" xcodebuild.log | cut -c1-1800 || true
-          echo =====; grep -n "appintentsmetadataprocessor" -A3 xcodebuild.log | grep -v "Pods.build" | cut -c1-500 | tail -30 || true
-          APP=build/Build/Products/Release-iphonesimulator/AnythingLLM.app
-          ls -R $APP/Metadata.appintents || true
-          python3 -m json.tool $APP/Metadata.appintents/extract.actionsdata | head -400 || true
       - run: ./check-siri-metadata.sh build/Build/Products/Release-iphonesimulator/AnythingLLM.app
-        if: always()
         working-directory: ios
       - name: Launch in the simulator
-        if: always()
         working-directory: ios
         run: |
           device=$(xcrun simctl list devices available | grep -E "iPhone" | head -1 | grep -oE "[0-9A-F-]{36}")
+          echo "SIMULATOR=$device" >> "$GITHUB_ENV"
           xcrun simctl boot "$device"; xcrun simctl bootstatus "$device" -b > /dev/null
           xcrun simctl install "$device" build/Build/Products/Release-iphonesimulator/AnythingLLM.app
           pid=$(xcrun simctl launch "$device" ai.AnythingLLM | awk '{print $2}')
@@ -83,8 +71,17 @@ jobs:
             head -c 6000 ~/Library/Logs/DiagnosticReports/AnythingLLM*.ips || true
             exit 1
           fi
+      - name: Test
+        if: always()
+        working-directory: ios
+        run: |
+          set -o pipefail
+          xcodebuild -workspace AnythingLLM.xcworkspace -scheme AnythingLLM -configuration Release \
+            -destination "platform=iOS Simulator,id=$SIMULATOR" -derivedDataPath build \
+            ARCHS=arm64 CODE_SIGNING_ALLOWED=NO ENABLE_TESTABILITY=YES test | tee xcodetest.log \
+            | grep -E "error:|Test Case|\*\* "
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: xcodebuild.log
-          path: ios/xcodebuild.log
+          name: logs
+          path: ios/*.log

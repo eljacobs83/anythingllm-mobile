@@ -1,5 +1,5 @@
 import React, { useCallback, useEffect, useRef, useState } from 'react';
-import { ActivityIndicator, NativeEventEmitter, Text, TouchableOpacity, View } from 'react-native';
+import { ActivityIndicator, DeviceEventEmitter, Text, TouchableOpacity, View } from 'react-native';
 import { useNavigation } from '@react-navigation/native';
 import { DrawerNavigationProp } from '@react-navigation/drawer';
 import { BottomSheetBackdrop, BottomSheetBackdropProps, BottomSheetScrollView } from '@gorhom/bottom-sheet';
@@ -101,7 +101,7 @@ export default function ThreadMenuSheet({ workspace, thread }: { workspace: Work
   const handleNewThread = () => {
     // Close the sheet first so it is not left open over the new thread.
     dismissAllSheets();
-    const eventEmitter = new NativeEventEmitter();
+    const eventEmitter = DeviceEventEmitter;
     WorkspaceThread.create({ workspaceSlug: workspace.slug }).then(newThread => {
       eventEmitter.emit('workspaceUpdate', {
         type: 'add-thread',
